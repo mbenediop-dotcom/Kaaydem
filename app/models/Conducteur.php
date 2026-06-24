@@ -16,4 +16,11 @@ class Conducteur extends Utilisateur
     {
         return $this->permis;
     }
+
+    public function setPermis($permis)
+    {
+        $this->permis = $permis;
+    }
 }
+
+?>

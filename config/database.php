@@ -12,7 +12,7 @@ try {
         $password
     );
 
-    echo "Connexion réussie";
+ +//   echo "Connexion réussie";
 
 } catch (PDOException $e) {
     echo "Erreur : " . $e->getMessage();
