@@ -14,8 +14,8 @@
 
     <p>Plateforme de covoiturage étudiant</p>
 
-<a href="../app/views/inscription.php">Inscription</a>
-    <a href="connexion.php">Connexion</a>
+    <a href="inscription.php">Inscription</a>
 
+<a href="../app/views/connexion.php">Connexion</a>
 </body>
 </html>
